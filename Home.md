@@ -5,5 +5,5 @@ _Written by Kaysaar, edit by PigeonPun_
 This wiki serves to help you in creating your own industry, market condiiton , ai core and colony item.
 
 # Industries
-
+[Introduction](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/First-Steps-:-Creating-CSV-file)
 
