@@ -6,5 +6,5 @@ This wiki serves to help you in creating your own industry, market condiiton , a
 
 # Industries
 
-## First Steps : Making CSV file 
+
 
