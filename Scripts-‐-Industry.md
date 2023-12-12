@@ -321,7 +321,49 @@ So for example you set that cost is lowered on worlds with such market condition
 
 This method is responsible for creating a tooltip that gives you information about industry.
 
+![image](https://github.com/Kaysaar/Campaign-Layer-Wiki/assets/95719616/2cd6d35a-3e59-4ebc-be95-08dbfa20b748)
+Honestly I don't recommend using that method unless you really wanna create different tooltips. Also makes it incompatible with WhichIndustry. Use those methods instead
 
+## addPostSupplySection(TooltipMakerAPI tooltip, boolean hasSupply, IndustryTooltipMode mode)
+adds tooltip section right under supply section
+## addPostDemandSection(TooltipMakerAPI tooltip, boolean hasSupply, IndustryTooltipMode mode)
+adds tooltip section right under demand section
+## addRightAfterDescriptionSection(TooltipMakerAPI tooltip, boolean hasSupply, IndustryTooltipMode mode)
+adds tooltip section right under description section
+## addPostDescriptionSection(TooltipMakerAPI tooltip, boolean hasSupply, IndustryTooltipMode mode)
+adds the tooltip section right under specifications like how much it will cost to build and how much time it will take.
+## addStabilityPostDemandSection(TooltipMakerAPI tooltip, boolean hasSupply, IndustryTooltipMode mode)
+adds tooltip section right under demand which describes stability modifiers 
+## addPostUpkeepSection(TooltipMakerAPI tooltip, boolean hasSupply, IndustryTooltipMode mode)
+adds tooltip section right under upkeep section
+## addInstalledItemsSection(TooltipMakerAPI tooltip, boolean hasSupply, IndustryTooltipMode mode)
+Add tooltip after the demand section that describes what items are installed: colony items and ai cores.
+## addImprovedSection(TooltipMakerAPI tooltip, boolean hasSupply, IndustryTooltipMode mode)
+Add tooltip after addInstalledItemsSection that describes effects of improving industry with story points (shown when industry is improved).
+## getStabilityPenalty()
+Calculates penalty for stability caused for example by deficit of certain commodity 
+## getStabilityAffectingDeficit ()
+Get deficit of commodity that you specified, which it’s lack will cause stability penalty.
+## getMarket()
+This method returns an instance of marketAPI, where the industry is located. This is why industries can not only influence itself, but entire market, which means it can affect 
+Market Conditions:
+Hazard Rating
+Colony Growth
+Income Mult 
+Upkeep Mult 
+## Supply/demand/income/upkeep of all industries on certain market
+Due to that industry can even affect multiple markets, even more industries and other things if you know what you are doing.
+Influencing things is the same as with industry, getHazard(), getIncomeMSuult(), getUpkeepMult(), getIndustries(), getIndustry(industry_id).
+Rest Methods are self explanatory that you only need to look in code.
+
+_**(I know the same can be said in industries but I really wanted to focus there on all functions I mainly use, same goes with market api. Here I focus on functions that I mainly use when adding Market Condition or Industry).**_
+
+	
+**Note: Only Difference here is influencing population growth as this is kinda different story (I'll add an explanation when I really wanna do it).**
+
+# Summary
+
+Those are methods, that I think are widley used, and knowing them will be benefitial for you, when you will embark on creating your own unique industry
 
 
 
