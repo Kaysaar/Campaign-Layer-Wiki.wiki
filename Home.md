@@ -2,16 +2,16 @@
 
 This wiki serves to help you in creating your own industry, market condiiton , ai core and colony item.
 
-# Industries
+## Industries
 
-[Making CSV file ](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/First-Steps-:-Creating-CSV-file)
+###[Making CSV file ](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/First-Steps-:-Creating-CSV-file)
 
-[Scripts: Explanation of methods ](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry)
+###[Scripts: Explanation of methods ](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry)
 
-# Colony Items (WIP)
+## Colony Items (WIP)
 
-# Market Conditions (WIP)
+## Market Conditions (WIP)
 
-# AI Cores (WIP)
+## AI Cores (WIP)
 
 
