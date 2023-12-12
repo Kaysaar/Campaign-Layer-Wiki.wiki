@@ -9,7 +9,7 @@ In this case we will be using industry called "Research Facility" from Ashes of 
 |aotd_research_facility|Research Facility|100|30||1|||researchfacility,structure||graphics/icons/industry/researchfacility.png|data.scripts.industry.KaysaarResearchFacility|Custom Description|2250|EXTREME|
 *Explanation of fields*
 |Fields|Explanation|
-|||
+
 |Id|Unique id of your industry (recommend adding prefix of your mod before id like aotd_research_facility)|
 |Name|Name of Industry|
 |Cost mult|Multiplier used for base price of building industry. 1 = 5000 Credits|
@@ -17,9 +17,11 @@ In this case we will be using industry called "Research Facility" from Ashes of 
 |Income/Upkeep|Multiplier used for base income of industry ( if 0 or not filled then API will treat industry as having no income: Very useful if you want to apply your own income in script without having to worry about market multipliers) 1 = 500 Credits|
 |Downgrade|Id of industry that is basically downgrade (this instance we specify what is downgrade for aotd_research_facility) If left unchecked then industry have no downgrade|
 |Upgrade|Id of industry that is basically upgrade (this instance we specify what is downgrade for aotd_research_facility) If left unchecked then industry have no upgrade|
-|Tags|Set of strings that are simply tags for example tag structure makes industry as structure 
-Industry as Industry etc etc...|
-|Build time|Base build time needed to build industry|
-|Build time|Base build time needed to build industry|
-
+|Tags|Set of strings that are simply tags for example tag structure makes industry as structure, industry as industry etc etc...|
+|Data|Its used for example in Industries/structures that have multiple options to choose (Stations for example),together with special tags|
+|Image|Path to image which starts from your mod directory recommend pathing like this graphics/icons/industry/image.png|
+|Plugin|Name of package where is script for your industry for example sth like this: data.kaysaar.aotd.vok.campaign.econ.industry.ResearchFacility.|  
+|Desc|Description of industry|
+|Order|This number specify in which order your industry will be placed in UI when industries on your colony are shown lower the number, it will be shown as first|
+|disruptDanger|Determines chances of your industry to get disrupted during raid|
 
