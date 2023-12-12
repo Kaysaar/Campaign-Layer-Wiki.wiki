@@ -293,7 +293,7 @@ Gets the current amount of days remaining till the industry will be functional.
 This method calculates how much your industry calculates interest in the Luddic Path, which makes for example cells to appear much quicker, affect Colony threat etc etc.
 ## getBuildingProgress()
 Gets current building progress of building 0 = 0%, 1=100%.
-## setBuildingProgress() 
+## setBuildingProgress(float progress) 
 sets current building progress of building 0 = 0%, 1=100% 
 ## notifyBeingRemoved(MarketInteractionMode, boolean forUpgrade)
 For me one of very important methods if your industry adds submarkets that storage things 
@@ -314,7 +314,7 @@ This is used to display text when industry is being constructed etc etc right he
 ![image](https://github.com/Kaysaar/Campaign-Layer-Wiki/assets/95719616/464fe5b1-dc93-4f57-b2f0-a279f018c1fa)
 ## getBuildCostOverride()
 gets you override for building cost.
-## setBuildCostOverride()
+## setBuildCostOverride(float days)
 Set override for building cost
 So for example you set that cost is lowered on worlds with such market condition, or its specific cost:
 ## createTooltip(IndustryTooltipMode mode, TooltipMakerAPI tooltip, boolean expanded)
@@ -351,7 +351,7 @@ Hazard Rating
 Colony Growth
 Income Mult 
 Upkeep Mult 
-## Supply/demand/income/upkeep of all industries on certain market
+# Supply/demand/income/upkeep of all industries on certain market
 Due to that industry can even affect multiple markets, even more industries and other things if you know what you are doing.
 Influencing things is the same as with industry, getHazard(), getIncomeMSuult(), getUpkeepMult(), getIndustries(), getIndustry(industry_id).
 Rest Methods are self explanatory that you only need to look in code.
