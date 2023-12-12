@@ -3,7 +3,7 @@
 
 # Industries
 ###  [Making CSV File part ](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/First-Steps-:-Creating-CSV-file)
-###  [Industry script part ](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry)
+###  [Industry Script part ](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry)
 
 # Colony Items 
 ### [Making CSV File part](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Making-CSV-File-%E2%80%90-Colony-item)
