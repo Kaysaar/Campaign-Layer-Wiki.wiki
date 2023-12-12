@@ -1,0 +1,25 @@
+Before we begin writing script it’s time to go to csv’s specifically we need to make in directory of name_of_your_mod_folder/data/campaign new file: *special_items.csv*
+|name|id|tags|tech/manufacturer|rarity|base price|stack size |cargo space|baseRaidDanger|icon|sound_id|plugin|plugin params|desc|order|
+|Hyperdimensional Processor|omega_processor|no_drop,pather8|[Data Corrupted] Unknown||10000000|1000|1|EXTREME|graphics/icons/items/hyperdimensional_processor.png|ui_chip_pickup|ui_industry_bp_drop|com.fs.starfarer.api.campaign.impl.items.GenericSpecialItemPlugin|Custom Description|200|
+
+*Explanation of Fields*
+
+|Fields|Explanation|
+
+|Name|Name of your item|
+|Id|Unique id of your item|
+|Tags|Set of strings that specify some effects : for example no_drop means that this item won't drop normally from example from Techmining, pather8 makes that this item generates 8 points of pather interest|
+|Tech/Manufacturer|Name of company/entity that created/invented this item|
+|Rarity|Honestly you can skip that field as it is apparently not used|
+|Base Price|Base Price of one such item|
+|Stack Size|How many instances of that item can be stacked in one square field of inventory|
+|Cargo Space|Determines how much cargo space does one instance of this item takes in inventory|
+|BaseRaidDanger|Determines how much danger for raid this item geneerates, when installed in colony|
+|Icon|path to your icon directory NOTE ! : Sprite of icon should be at best 80x80 as most if icons are done in that dimensions|
+|Sound Id|Id of sound, of which this sound is used when you pick up the item|
+|Sound Id Drop|Id of sound, of which this sound is used when you drop the item|
+|Plugin|Package name of item plugin: For usual Colony Items its the best to use GenericSpecialItemPlugin  or if you want to make your own plugin, then extending from this class|
+|Plugin Params|It passes (in that case) set of strings to "data" field in Item. GenericSpecialItemPlugin uses this to determine in which industries this item can be used (Remember to pass id's of those industries)|
+|Description|Custom description of said item|
+|Order|Order in which are rendered|
+
