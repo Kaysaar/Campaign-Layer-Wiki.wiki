@@ -21,5 +21,5 @@ Before we begin writing script it’s time to go to csv’s specifically we need
 |Plugin|Package name of item plugin: For usual Colony Items its the best to use GenericSpecialItemPlugin  or if you want to make your own plugin, then extending from this class|
 |Plugin Params|It passes (in that case) set of strings to "data" field in Item. GenericSpecialItemPlugin uses this to determine in which industries this item can be used (Remember to pass id's of those industries)|
 |Description|Custom description of said item|
-|Order|Order in which are rendered|
+|Order|Sorting order in inventory|
 
