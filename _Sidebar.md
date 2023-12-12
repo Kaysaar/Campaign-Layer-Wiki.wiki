@@ -38,7 +38,7 @@
 #### [canInstallAICores()](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry#caninstallaicores)
 #### [getBuildCostOverride()](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry#getbuildcostoverride)
 #### [setBuildCostOverride()](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry#setbuildcostoverride)
-#### [Tooltip Section](createTooltip(IndustryTooltipMode mode, TooltipMakerAPI tooltip, boolean expanded))
+#### [Tooltip Section](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry#createtooltipindustrytooltipmode-mode-tooltipmakerapi-tooltip-boolean-expanded)
 #### [https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry#getstabilitypenalty](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry#getstabilitypenalty) 
 #### [getStabilityAffectingDeficit ()](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry#getstabilityaffectingdeficit-)
 #### [Supply/demand/income/upkeep of all industries on certain market](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry#supplydemandincomeupkeep-of-all-industries-on-certain-market)
