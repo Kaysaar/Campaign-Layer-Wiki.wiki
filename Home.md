@@ -10,4 +10,10 @@ This wiki serves to help you in creating your own industry, market condiiton , a
 
 [Scripts: Explanation of methods ](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Scripts-‐-Industry)
 
+# Colony Items (WIP)
+
+# Market Conditions (WIP)
+
+# AI Cores (WIP)
+
 
