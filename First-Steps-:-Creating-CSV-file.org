@@ -8,13 +8,18 @@ In this case we will be using industry called "Research Facility" from Ashes of 
 |id|name|cost mult|build time|income|upkeep|downgrade|upgrade|tags|data|image|plugin|desc|order|disruptDanger|
 |aotd_research_facility|Research Facility|100|30||1|||researchfacility,structure||graphics/icons/industry/researchfacility.png|data.scripts.industry.KaysaarResearchFacility|Custom Description|2250|EXTREME|
 *Explanation of fields*
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+|Fields|Explanation|
+|||
+|Id|Unique id of your industry (recommend adding prefix of your mod before id like aotd_research_facility)|
+|Name|Name of Industry|
+|Cost mult|Multiplier used for base price of building industry. 1 = 5000 Credits|
+|Build time|Base build time needed to build industry|
+|Income/Upkeep|Multiplier used for base income of industry ( if 0 or not filled then API will treat industry as having no income: Very useful if you want to apply your own income in script without having to worry about market multipliers) 1 = 500 Credits|
+|Downgrade|Id of industry that is basically downgrade (this instance we specify what is downgrade for aotd_research_facility) If left unchecked then industry have no downgrade|
+|Upgrade|Id of industry that is basically upgrade (this instance we specify what is downgrade for aotd_research_facility) If left unchecked then industry have no upgrade|
+|Tags|Set of strings that are simply tags for example tag structure makes industry as structure 
+Industry as Industry etc etc...|
+|Build time|Base build time needed to build industry|
+|Build time|Base build time needed to build industry|
 
 
