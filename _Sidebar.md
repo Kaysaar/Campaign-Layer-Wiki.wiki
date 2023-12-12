@@ -7,5 +7,6 @@
 
 # Colony Items (WIP)
 ### [Making CSV File](https://github.com/Kaysaar/Campaign-Layer-Wiki/wiki/Making-CSV-File-%E2%80%90-Colony-item)
+### Creating Script For Your Item 
 # Market Conditions(WIP)
 # AI Cores (WIP)
